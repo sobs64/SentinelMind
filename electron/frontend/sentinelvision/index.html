@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SentinelVision — Attack Chain Playback</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    :root{
+      --bg:#0b1020; --panel:#111833; --ink:#dfe6ff; --muted:#9aa6ce; --accent:#7aa2ff;
+      --cred:#ff4d4d; --lat:#ff8c00; --exf:#4da3ff; --other:#9aa6ce;
+      --edge:#44507a; --node:#1a2756; --nodeStroke:#7aa2ff;
+      --glass-bg: rgba(28, 38, 80, 0.4); --glass-border: rgba(92, 122, 255, 0.2);
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    header{padding:16px 20px;display:flex;align-items:center;gap:14px;background:#0d1430;border-bottom:1px solid #1a2450;position:sticky;top:0;z-index:5}
+    h1{font-size:18px;margin:0;color:#e6ecff}
+    .btn{background:var(--panel);color:var(--ink);border:1px solid #253064;padding:8px 12px;border-radius:10px;cursor:pointer}
+    .btn:hover{border-color:var(--accent)}
+    .glass-btn {
+      background: var(--glass-bg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--ink);
+      border: 1px solid var(--glass-border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    .glass-btn:hover {
+      background: rgba(38, 52, 110, 0.5);
+      border-color: rgba(122, 162, 255, 0.4);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+    .row{display:flex;gap:8px;flex-wrap:wrap}
+    .status{margin-left:auto;font-size:12px;color:var(--muted)}
+    #canvasWrap{height:calc(100% - 64px);display:grid;grid-template-columns:1fr 340px}
+    #stage{min-height:560px;position:relative;overflow:hidden;background:radial-gradient(1200px 700px at 60% -200px,#1b2658 0%,#0b1020 60%)}
+    #legend{background:var(--panel);border-left:1px solid #1a2450;padding:14px;overflow:auto}
+    .pill{display:inline-block;padding:3px 8px;margin:4px 8px 4px 0;border-radius:999px;font-size:12px}
+    .cred{background:#3b0f0f;border:1px solid var(--cred)} .lat{background:#3a2200;border:1px solid var(--lat)} .exf{background:#0e223a;border:1px solid var(--exf)} .other{background:#1b223a;border:1px solid var(--other)}
+    #log{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:1.45;color:#c9d3ff;background:#0d1330;border:1px solid #1a2450;border-radius:8px;padding:8px;height:180px;overflow:auto}
+    .node{position:absolute;background:var(--node);border:1px solid var(--nodeStroke);color:#e9efff;padding:6px 10px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.45);white-space:nowrap;max-width:220px;overflow:hidden;text-overflow:ellipsis}
+    .node .id{font-weight:600}.node .label{font-size:11px;color:var(--muted)}
+    svg{position:absolute;inset:0;pointer-events:none}
+    .edge{stroke:var(--edge);stroke-width:2;opacity:.65}
+    .edge-live{stroke-width:3.5;opacity:1;filter:drop-shadow(0 0 6px rgba(122,162,255,.6))}
+    select.btn{appearance:none;-webkit-appearance:none;-moz-appearance:none;padding-right:28px;position:relative}
+    .hint{font-size:12px;color:var(--muted);margin:6px 0 10px}
+    .sep{height:1px;background:#1a2450;margin:10px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <button id="btnBack" class="glass-btn" title="Return to Dashboard">← Back to Dashboard</button>
+    <h1>SentinelVision</h1>
+
+    <div class="row">
+      <label for="viewMode" style="font-size:12px;color:var(--muted);align-self:center;">View Mode</label>
+      <select id="viewMode" class="btn" title="Choose graph detail level">
+        <option value="basic">Basic (easy)</option>
+        <option value="soc">SOC Analyst (detailed)</option>
+      </select>
+
+      <label for="logType" style="font-size:12px;color:var(--muted);align-self:center;">Log Type</label>
+      <select class="btn" id="logType" title="Choose log source"></select>
+
+      <button class="btn" id="btnApi">Load Graph (API)</button>
+      <button class="btn" id="btnLatest">Load Latest</button>
+      <button class="btn" id="btnLocal">Load Local graph.json</button>
+      <button class="btn" id="btnPlay">Play</button>
+      <button class="btn" id="btnReset">Reset</button>
+    </div>
+
+    <div class="status" id="status">idle</div>
+  </header>
+
+  <div id="canvasWrap">
+    <div id="stage">
+      <svg id="edges"></svg>
+    </div>
+    <aside id="legend">
+      <h3 style="margin:6px 0 8px 0;">Legend</h3>
+      <div id="legendContent">
+        <div><span class="pill cred"></span> Credential Access</div>
+        <div><span class="pill lat"></span> Lateral Movement</div>
+        <div><span class="pill exf"></span> Exfiltration</div>
+        <div><span class="pill other"></span> Other / Unknown</div>
+      </div>
+
+      <div class="sep"></div>
+      <h3 style="margin:14px 0 8px 0;">Steps</h3>
+      <div id="stepsHint" class="hint"></div>
+      <ol id="steps" style="padding-left:18px;"></ol>
+
+      <h3 style="margin:14px 0 8px 6px;">Log</h3>
+      <div id="log"></div>
+    </aside>
+  </div>
+
+  <script>
+
+
+// Dynamically pick backend host (works in browser + Electron)
+const host = window.location.hostname && window.location.hostname !== "" 
+  ? window.location.hostname 
+  : "localhost";
+const API = `http://${host}:5500`;
+
+
+
+
+  const colorFor = (t) => {
+    if(!t) return '#9aa6ce';
+    t=(''+t).toLowerCase();
+    if(t.includes('credential')) return '#ff4d4d';
+    if(t.includes('lateral'))    return '#ff8c00';
+    if(t.includes('exfil'))      return '#4da3ff';
+    return '#9aa6ce';
+  };
+
+  // --- View-mode helpers ---
+  const viewModeSel = document.getElementById('viewMode');
+  const isBasic = () => viewModeSel.value === 'basic';
+
+  // Normalize any spelling to a single internal keyword
+  const normalizeType = (t) => {
+    const low = (t||'').toLowerCase();
+    if (low === 'full' || low === 'fulll' || low === 'combined') return 'full';
+    return t;
+  };
+
+  // Friendly names for Basic view
+  function friendlyName(id,label){
+    const low = (id||'').toLowerCase();
+    if (low.includes('skype')) return 'Skype';
+    if (low.includes('user') && low.includes('laptop')) return 'Your computer';
+    if (low.startsWith('web')) return 'Website server';
+    if (low.includes('db')) return 'Company database';
+    if (low.includes('file')) return 'Shared files';
+    if (low.includes('dmz')) return 'Gateway';
+    if (low.includes('siem')) return 'Log system';
+    if (low.startsWith('ext-')) return 'External site';
+    if (low.includes('registry')) return 'Auto-start setting';
+    if (label) return label;
+    return id || 'System';
+  }
+
+  // Friendly step sentence
+  function friendlyStep(e){
+    const s = friendlyName(e.source, e.source_label);
+    const t = friendlyName(e.target, e.target_label);
+    const base = e.note ? ` – ${e.note}` : '';
+    if ((e.tactic||'').toLowerCase().includes('credential')) return `${s} tried to sign in or guess a password on ${t}${base}`;
+    if ((e.tactic||'').toLowerCase().includes('lateral'))    return `${s} connected to ${t}${base}`;
+    if ((e.tactic||'').toLowerCase().includes('exfil'))      return `${s} sent data to ${t}${base}`;
+    if ((e.tactic||'').toLowerCase().includes('persistence'))return `${s} set up auto-start or access on ${t}${base}`;
+    if ((e.tactic||'').toLowerCase().includes('defense'))    return `${s} changed or hid logs on ${t}${base}`;
+    if ((e.tactic||'').toLowerCase().includes('execution'))  return `${s} ran a command on ${t}${base}`;
+    if ((e.tactic||'').toLowerCase().includes('discovery'))  return `${s} looked around on ${t}${base}`;
+    return `${s} interacted with ${t}${base}`;
+  }
+
+  let GRAPH = {nodes:[], edges:[]}, arranged=false, playing=false;
+  const stage=document.getElementById('stage'), svg=document.getElementById('edges');
+  const statusEl=document.getElementById('status'), stepsEl=document.getElementById('steps'), logEl=document.getElementById('log');
+  const logTypeSel=document.getElementById('logType');
+  const stepsHint=document.getElementById('stepsHint');
+  const legendContent=document.getElementById('legendContent');
+
+  function setStatus(s){ statusEl.textContent=s; console.log('[status]',s); }
+  function log(m){ const t=new Date().toLocaleTimeString(); logEl.textContent += `[${t}] ${m}\n`; logEl.scrollTop=logEl.scrollHeight; console.log(m); }
+  function selectedType(){ return (logTypeSel && logTypeSel.value) ? logTypeSel.value : 'application'; }
+  function selectedTypeNormalized(){ return normalizeType(selectedType()); }
+
+  // ---- Loaders ----
+  async function populateTypes(){
+    // Include "fulll" (spelled as requested) in the UI; we'll normalize it internally.
+    const fallback = ['application','system','network','skype-incident','fulll'];
+    try{
+      const res = await fetch(`${API}/log-types`);
+      if(!res.ok) throw new Error('non-200');
+      const types = await res.json();
+      // Ensure "fulll" appears even if backend doesn't know it
+      const set = new Set(Array.isArray(types) ? types : []);
+      set.add('fulll');
+      fillTypeOptions(Array.from(set));
+    }catch(_){
+      fillTypeOptions(fallback);
+    }
+  }
+  function fillTypeOptions(types){
+    logTypeSel.innerHTML='';
+    types.forEach(t=>{
+      const opt=document.createElement('option');
+      opt.value=t;
+      // Pretty label for "fulll"
+      if ((t||'').toLowerCase() === 'fulll') {
+        opt.textContent = 'Full (combined)';
+      } else {
+        opt.textContent=t.charAt(0).toUpperCase()+t.slice(1);
+      }
+      logTypeSel.appendChild(opt);
+    });
+  }
+
+  // Merge helper for "full" (application + system + network)
+  function mergeGraphs(graphs){
+    const merged = {nodes:[], edges:[], meta:{type:'full'}};
+    // collect
+    graphs.forEach(g=>{
+      if(!g) return;
+      if(Array.isArray(g.nodes)) merged.nodes.push(...g.nodes);
+      if(Array.isArray(g.edges)) merged.edges.push(...g.edges);
+    });
+    // de-dupe nodes by id
+    const nodeMap = {};
+    merged.nodes.forEach(n => { if(n && n.id) nodeMap[n.id] = nodeMap[n.id] || n; });
+    merged.nodes = Object.values(nodeMap);
+    // de-dupe edges by a stable signature
+    const seen = new Set();
+    const cleanEdges = [];
+    for(const e of merged.edges){
+      if(!e) continue;
+      const sig = [
+        e.source, e.target,
+        (e.tactic||''),
+        (e.technique||''),
+        (e.note||'')
+      ].join('|');
+      if(!seen.has(sig)){ seen.add(sig); cleanEdges.push(e); }
+    }
+    merged.edges = cleanEdges;
+    merged.meta.events = merged.edges.length;
+    return merged;
+  }
+
+  async function loadFullGraph(){
+    setStatus('loading full (app+sys+net) ...');
+    // Try backend first (if it supports type=full)
+    try {
+      const res = await fetch(`${API}/graph?type=full&t=${Date.now()}`, {cache:'no-store'});
+      if (res.ok) {
+        const data = await res.json();
+        if (data && Array.isArray(data.nodes) && Array.isArray(data.edges)) {
+          // ensure meta
+          data.meta = data.meta || {};
+          data.meta.type = data.meta.type || 'full';
+          data.meta.events = data.meta.events ?? data.edges.length;
+          applyGraph(data);
+          setStatus('loaded full (backend)');
+          return;
+        }
+      }
+    } catch(_) { /* fall through to frontend merge */ }
+
+    // Frontend merge fallback
+    try{
+      const types = ['application','system','network'];
+      const graphs = [];
+      for (const t of types){
+        const res = await fetch(`${API}/graph?type=${encodeURIComponent(t)}&t=${Date.now()}`, {cache:'no-store'});
+        if(res.ok){
+          const data = await res.json();
+          graphs.push(data);
+        } else {
+          log(`failed loading ${t} (${res.status})`);
+        }
+      }
+      const merged = mergeGraphs(graphs);
+      applyGraph(merged);
+      setStatus('loaded full (combined)');
+    }catch(e){
+      setStatus('error'); log(e.message);
+    }
+  }
+
+  async function loadFromAPI(){
+    const rawType = selectedType();
+    const type = selectedTypeNormalized();
+    if(type === 'full'){ return loadFullGraph(); }
+    setStatus(`loading from API (${rawType}) ...`);
+    try{
+      const res = await fetch(`${API}/graph?type=${encodeURIComponent(rawType)}&t=${Date.now()}`, {cache:'no-store'});
+      if(!res.ok){ setStatus(`fetch failed ${res.status}`); return; }
+      const data = await res.json();
+      applyGraph(data);
+      setStatus(`loaded from /graph (${rawType})`);
+    }catch(e){ setStatus('error'); log(e.message); }
+  }
+
+  async function loadLatest(){
+    const rawType = selectedType();
+    const type = selectedTypeNormalized();
+    if(type === 'full'){ return loadFullGraph(); }
+    setStatus(`loading latest (${rawType}) ...`);
+    try{
+      const res = await fetch(`${API}/graph?type=${encodeURIComponent(rawType)}&t=${Date.now()}`, {cache:'no-store'});
+      if(!res.ok){ setStatus(`fetch failed ${res.status}`); return; }
+      const data = await res.json();
+      applyGraph(data);
+      setStatus(`loaded latest (${rawType})`);
+    }catch(e){ setStatus('error'); log(e.message); }
+  }
+
+  async function loadLocal(){
+    const candidates = [
+      'graph.json',
+      'frontend/sentinelvision/graph.json',
+      '../graph.json',
+      '../../graph.json',
+      'SentinelMind_starter/frontend/sentinelvision/graph.json'
+    ];
+    for(const url of candidates){
+      try{
+        const res = await fetch(url+'?t='+Date.now(), {cache:'no-store'});
+        if(res.ok){
+          const data = await res.json();
+          applyGraph(data);
+          setStatus(`loaded ${url}`);
+          return;
+        }
+      }catch(_){}
+    }
+    setStatus('could not find graph.json in known paths');
+  }
+
+  // ---- Graph render pipeline ----
+  function applyGraph(data){
+    if(!data || !Array.isArray(data.nodes) || !Array.isArray(data.edges)){
+      setStatus('empty/invalid graph'); return;
+    }
+    GRAPH = data;
+
+    const meta = data.meta || {};
+    const tag = ` [${meta.type || selectedTypeNormalized()} · ${meta.events ?? '?'} evts${meta.fallback ? ' · fallback' : ''}]`;
+    setStatus(`graph: ${GRAPH.nodes.length} nodes, ${GRAPH.edges.length} edges${tag}`);
+
+    renderLegend();
+    renderSteps();
+    arranged=false;
+    draw();
+  }
+
+  function renderLegend(){
+    if(isBasic()){
+      legendContent.innerHTML = `
+        <div><span class="pill cred"></span> Sign-in / password activity</div>
+        <div><span class="pill lat"></span> Movement between systems</div>
+        <div><span class="pill exf"></span> Data leaving your network</div>
+        <div><span class="pill other"></span> Other activity</div>
+      `;
+      stepsHint.textContent = 'Plain-language steps are shown below. Colors match the activity type.';
+    } else {
+      legendContent.innerHTML = `
+        <div><span class="pill cred"></span> Credential Access</div>
+        <div><span class="pill lat"></span> Lateral Movement</div>
+        <div><span class="pill exf"></span> Exfiltration</div>
+        <div><span class="pill other"></span> Other / Unknown</div>
+      `;
+      stepsHint.textContent = 'Detailed steps with MITRE tactics/techniques and step numbers.';
+    }
+  }
+
+  function renderSteps(){
+    stepsEl.innerHTML='';
+    const sorted=[...GRAPH.edges].sort((a,b)=>(a.stepNum||0)-(b.stepNum||0));
+    if(isBasic()){
+      sorted.forEach(e=>{
+        const li=document.createElement('li');
+        const text = friendlyStep(e);
+        li.innerHTML = `<span style="color:${colorFor(e.tactic)}">${text}</span>`;
+        stepsEl.appendChild(li);
+      });
+    }else{
+      sorted.forEach(e=>{
+        const li=document.createElement('li');
+        li.innerHTML = `<b>#${e.stepNum||'?'}</b> <span style="color:${colorFor(e.tactic)}">${e.tactic||'Unknown'}</span> ${e.technique? '('+e.technique+')':''} — <code>${e.source}</code> → <code>${e.target}</code>${e.note?` <span class="hint">— ${e.note}</span>`:''}`;
+        stepsEl.appendChild(li);
+      });
+    }
+  }
+
+  function clearStage(){
+    Array.from(stage.querySelectorAll('.node')).forEach(n=>n.remove());
+    while(svg.firstChild) svg.removeChild(svg.firstChild);
+  }
+
+  function layoutNodes(W,H){
+    const n=GRAPH.nodes.length, R=Math.max(160, Math.min(W,H)/2 - 80);
+    GRAPH.nodes.forEach((node,i)=>{
+      const a=(i/n)*Math.PI*2;
+      node._x=W/2 + R*Math.cos(a);
+      node._y=H/2 + R*Math.sin(a);
+    });
+    arranged=true;
+  }
+
+  function draw(){
+    clearStage();
+    const rect=stage.getBoundingClientRect(); const W=rect.width, H=rect.height;
+    if(!arranged) layoutNodes(W,H);
+
+    // nodes
+    GRAPH.nodes.forEach(n=>{
+      const el=document.createElement('div'); el.className='node';
+      el.style.left=(n._x-60)+'px'; el.style.top=(n._y-18)+'px';
+      const titleId = isBasic() ? friendlyName(n.id, n.label) : (n.id);
+      const subtitle = isBasic() ? '' : (n.label||'');
+      el.innerHTML=`<div class="id">${titleId}</div>${subtitle?`<div class="label">${subtitle}</div>`:''}`;
+      stage.appendChild(el);
+    });
+
+    // edges
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    GRAPH.edges.forEach(e=>{
+      const s=GRAPH.nodes.find(n=>n.id===e.source), t=GRAPH.nodes.find(n=>n.id===e.target);
+      if(!s||!t) return;
+      const line=document.createElementNS('http://www.w3.org/2000/svg','line');
+      line.setAttribute('x1',s._x); line.setAttribute('y1',s._y);
+      line.setAttribute('x2',t._x); line.setAttribute('y2',t._y);
+      line.setAttribute('class','edge');
+      if(!isBasic()){
+        // keep edges colored only in SOC to emphasize tactics
+        line.style.stroke = colorFor(e.tactic);
+        line.style.opacity = 0.9;
+      }
+      svg.appendChild(line);
+    });
+  }
+
+  // ---- Playback ----
+  function resetPlayback(){ playing=false; draw(); setStatus('ready'); }
+
+  async function play(){
+    if(!GRAPH.edges.length){ setStatus('no edges'); return; }
+    resetPlayback(); playing=true;
+    const sorted=[...GRAPH.edges].sort((a,b)=>(a.stepNum||0)-(b.stepNum||0));
+    for(const e of sorted){
+      if(!playing) break;
+      const s=GRAPH.nodes.find(n=>n.id===e.source), t=GRAPH.nodes.find(n=>n.id===e.target);
+      if(!s||!t) continue;
+      const line=document.createElementNS('http://www.w3.org/2000/svg','line');
+      line.setAttribute('x1',s._x); line.setAttribute('y1',s._y);
+      line.setAttribute('x2',t._x); line.setAttribute('y2',t._y);
+      line.setAttribute('class','edge edge-live');
+      line.style.stroke=isBasic()? '#7aa2ff' : colorFor(e.tactic);
+      svg.appendChild(line);
+      const stepText = isBasic()
+        ? friendlyStep(e)
+        : `#${e.stepNum||'?'} ${e.source} → ${e.target} | ${e.tactic||'Unknown'} ${e.technique? '('+e.technique+')':''}`;
+      log(stepText);
+      await new Promise(r=>setTimeout(r,800));
+    }
+    setStatus('done'); playing=false;
+  }
+
+  // ---- Wire UI ----
+  document.getElementById('btnApi').onclick    = loadFromAPI;
+  document.getElementById('btnLatest').onclick = loadLatest;
+  document.getElementById('btnLocal').onclick  = loadLocal;
+  document.getElementById('btnPlay').onclick   = play;
+  document.getElementById('btnReset').onclick  = resetPlayback;
+  document.getElementById('btnBack').onclick   = () => {
+    if (typeof require !== 'undefined') {
+      const { ipcRenderer } = require('electron');
+      ipcRenderer.send('go-back-dashboard');
+    } else {
+      console.log('Would navigate back to dashboard (Electron IPC not available)');
+      alert('In a browser, this would return to the dashboard');
+    }
+  };
+  window.addEventListener('resize', ()=>{ arranged=false; if(GRAPH.nodes.length) draw(); });
+  viewModeSel.addEventListener('change', ()=>{ renderLegend(); renderSteps(); draw(); });
+
+  // initial
+  (async function init(){
+    await populateTypes();
+    loadFromAPI(); // auto-load selected type
+  })();
+</script>
+
+</body>
+</html>

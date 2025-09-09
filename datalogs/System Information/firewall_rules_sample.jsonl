@@ -1,0 +1,100 @@
+{"Name": "NETDIS-UPnPHost-Out-TCP", "DisplayName": "Network Discovery (UPnP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "WFDPRINT-SPOOL-Out-Active", "DisplayName": "Wi-Fi Direct Spooler Use (Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-Out-TCP", "DisplayName": "Remote Assistance (TCP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-SSDPSrv-Out-UDP-Active", "DisplayName": "Network Discovery (SSDP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-WSDEVNT-Out-TCP-Active", "DisplayName": "Network Discovery (WSD Events-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RemoteEventLogSvc-NP-In-TCP-NoScope", "DisplayName": "Remote Event Log Management (NP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteTask-In-TCP-NoScope", "DisplayName": "Remote Scheduled Tasks Management (RPC)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WFDPRINT-SPOOL-In-Active", "DisplayName": "Wi-Fi Direct Spooler Use (In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-Out-TCP-Active", "DisplayName": "Remote Assistance (TCP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "MSDTC-Out-TCP", "DisplayName": "Distributed Transaction Co-ordinator (TCP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RRAS-L2TP-Out-UDP", "DisplayName": "Routing and Remote Access (L2TP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-PTB-Out", "DisplayName": "Core Networking - Packet Too Big (ICMPv6-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "CDPSvc-Out-UDP", "DisplayName": "Connected Devices Platform (UDP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "PNRPMNRS-PNRP-In-UDP", "DisplayName": "Windows Collaboration Computer Name Registration Service (PNRP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-NB_Name-Out-UDP", "DisplayName": "Network Discovery (NB-Name-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-NB_Datagram-Out-UDP", "DisplayName": "Network Discovery (NB-Datagram-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "Collab-P2PHost-WSD-In-UDP", "DisplayName": "Windows Peer to Peer Collaboration Foundation (WSD-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteEventLogSvc-In-TCP", "DisplayName": "Remote Event Log Management (RPC)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-IPv6-In", "DisplayName": "Core Networking - IPv6 (IPv6-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CDPSvc-WFD-Out-TCP", "DisplayName": "Connected Devices Platform - WiFi Direct Transport (TCP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-LLMNR-In-UDP", "DisplayName": "Network Discovery (LLMNR-UDP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteEventLogSvc-NP-In-TCP", "DisplayName": "Remote Event Log Management (NP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "SNMPTRAP-In-UDP", "DisplayName": "SNMP Trap Service (UDP In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "MDNS-Out-UDP-Domain-Active", "DisplayName": "mDNS (UDP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "DeliveryOptimization-UDP-In", "DisplayName": "Delivery Optimization (UDP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-PP-Out", "DisplayName": "Core Networking - Parameter Problem (ICMPv6-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-RA-In", "DisplayName": "Core Networking - Router Advertisement (ICMPv6-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP4-DUFRAG-In", "DisplayName": "Core Networking - Destination Unreachable Fragmentation Needed (ICMPv4-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-DHCP-In", "DisplayName": "Core Networking - Dynamic Host Configuration Protocol (DHCP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-DAS-In-UDP-Active", "DisplayName": "Network Discovery (WSD-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RRAS-GRE-In", "DisplayName": "Routing and Remote Access (GRE-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "TPMVSCMGR-RPCSS-In-TCP-NoScope", "DisplayName": "TPM Virtual Smart Card Management (DCOM-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-DHCPV6-In", "DisplayName": "Core Networking - Dynamic Host Configuration Protocol for IPv6(DHCPV6-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "MSDTC-KTMRM-In-TCP", "DisplayName": "Distributed Transaction Co-ordinator (RPC)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-SSDPSrv-In-UDP-Teredo", "DisplayName": "Network Discovery for Teredo (SSDP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "MsiScsi-Out-TCP", "DisplayName": "iSCSI Service (TCP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-UPnP-Out-TCP", "DisplayName": "Network Discovery (UPnPHost-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "CDPSvc-Out-TCP", "DisplayName": "Connected Devices Platform (TCP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "MSDTC-RPCSS-In-TCP-NoScope", "DisplayName": "Distributed Transaction Co-ordinator (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WFDPRINT-SCAN-In-Active", "DisplayName": "Wi-Fi Direct Scan Service Use (In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-PnrpSvc-UDP-OUT", "DisplayName": "Remote Assistance (PNRP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-FDPHOST-In-UDP-Active", "DisplayName": "Network Discovery (WSD-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-RS-Out", "DisplayName": "Core Networking - Router Solicitation (ICMPv6-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-SSDPSrv-Out-UDP-Active", "DisplayName": "Remote Assistance (SSDP UDP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-SSDPSrv-Out-TCP-Active", "DisplayName": "Remote Assistance (SSDP TCP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-WSDEVNT-In-TCP-Active", "DisplayName": "Network Discovery (WSD Events-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-NDS-In", "DisplayName": "Core Networking - Neighbour Discovery Solicitation (ICMPv6-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "EventForwarder-RPCSS-In-TCP", "DisplayName": "Remote Event Monitor (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-DCOM-In-TCP-NoScope-Active", "DisplayName": "Remote Assistance (DCOM-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-UPnPHost-Out-TCP-Active", "DisplayName": "Network Discovery (UPnP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-WSDEVNTS-In-TCP-Active", "DisplayName": "Network Discovery (WSD EventsSecure-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RVM-RPCSS-In-TCP", "DisplayName": "Remote Volume Management (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-RAServer-In-TCP-NoScope-Active", "DisplayName": "Remote Assistance (RA Server TCP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-UPnPHost-In-TCP-Active", "DisplayName": "Network Discovery (UPnP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteEventLogSvc-RPCSS-In-TCP-NoScope", "DisplayName": "Remote Event Log Management (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-LR2-Out", "DisplayName": "Core Networking - Multicast Listener Report v2 (ICMPv6-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "CoreNet-Diag-ICMP6-EchoRequest-Out", "DisplayName": "Core Networking Diagnostics - ICMP Echo Request (ICMPv6-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "EventForwarder-In-TCP", "DisplayName": "Remote Event Monitor (RPC)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NVS-FrameServer-In-UDP-NoScope", "DisplayName": "Microsoft Media Foundation Network Source IN [UDP 5004-5009]", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "Microsoft-Windows-Enrollment-WinRT-TCP-Out", "DisplayName": "Windows Device Management Enrolment Service (TCP out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "SNMPTRAP-In-UDP-NoScope", "DisplayName": "SNMP Trap Service (UDP In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WMI-ASYNC-In-TCP", "DisplayName": "Windows Management Instrumentation (ASync-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-Diag-ICMP4-EchoRequest-Out-NoScope", "DisplayName": "Core Networking Diagnostics - ICMP Echo Request (ICMPv4-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "MDNS-Out-UDP-Public-Active", "DisplayName": "mDNS (UDP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "WMI-WINMGMT-In-TCP", "DisplayName": "Windows Management Instrumentation (WMI-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteFwAdmin-RPCSS-In-TCP", "DisplayName": "Windows Defender Firewall Remote Management (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "PerfLogsAlerts-PLASrv-In-TCP", "DisplayName": "Performance Logs and Alerts (TCP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WINRM-HTTP-In-TCP", "DisplayName": "Windows Remote Management (HTTP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "DeliveryOptimization-TCP-In", "DisplayName": "Delivery Optimization (TCP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "MSDTC-Out-TCP-NoScope", "DisplayName": "Distributed Transaction Co-ordinator (TCP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-NB_Name-In-UDP", "DisplayName": "Network Discovery (NB-Name-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "vm-monitoring-rpc", "DisplayName": "Virtual Machine Monitoring (RPC)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-LD-Out", "DisplayName": "Core Networking - Multicast Listener Done (ICMPv6-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "Microsoft-Windows-DeviceManagement-CertificateInstall-TCP-Out", "DisplayName": "Windows Device Management Certificate Installer (TCP out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "MsiScsi-In-TCP", "DisplayName": "iSCSI Service (TCP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-PnrpSvc-UDP-In-EdgeScope", "DisplayName": "Remote Assistance (PNRP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RRAS-PPTP-In-TCP", "DisplayName": "Routing and Remote Access (PPTP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-Teredo-Out", "DisplayName": "Core Networking - Teredo (UDP-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RVM-VDS-In-TCP", "DisplayName": "Remote Volume Management - Virtual Disk Service (RPC)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "TPMVSCMGR-Server-In-TCP-NoScope", "DisplayName": "TPM Virtual Smart Card Management (TCP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WMI-WINMGMT-Out-TCP", "DisplayName": "Windows Management Instrumentation (WMI-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-NB_Datagram-In-UDP-NoScope", "DisplayName": "Network Discovery (NB-Datagram-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "vm-monitoring-dcom", "DisplayName": "Virtual Machine Monitoring (DCOM-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "CoreNet-ICMP6-RS-In", "DisplayName": "Core Networking - Router Solicitation (ICMPv6-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WMI-RPCSS-In-TCP", "DisplayName": "Windows Management Instrumentation (DCOM-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WirelessDisplay-Infra-In-TCP", "DisplayName": "Wireless Display Infrastructure Back Channel (TCP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "PNRPMNRS-SSDPSrv-Out-UDP", "DisplayName": "Windows Collaboration Computer Name Registration Service (SSDP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "NETDIS-FDRESPUB-WSD-In-UDP-Active", "DisplayName": "Network Discovery (Pub-WSD-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-WSDEVNTS-Out-TCP", "DisplayName": "Network Discovery (WSD EventsSecure-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "CoreNet-GP-LSASS-Out-TCP", "DisplayName": "Core Networking - Group Policy (LSASS-Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "Microsoft-Windows-Troubleshooting-HTTP-HTTPS-Out", "DisplayName": "Recommended Troubleshooting Client (HTTP/HTTPS Out)", "Enabled": "True", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "RemoteTask-RPCSS-In-TCP-NoScope", "DisplayName": "Remote Scheduled Tasks Management (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteAssistance-PnrpSvc-UDP-In-EdgeScope-Active", "DisplayName": "Remote Assistance (PNRP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-UPnPHost-Out-TCP-NoScope", "DisplayName": "Network Discovery (UPnP-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}
+{"Name": "Collab-PNRP-In-UDP", "DisplayName": "Windows Peer to Peer Collaboration Foundation (PNRP-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "DIAL-Protocol-Server-In-TCP-NoScope", "DisplayName": "DIAL protocol server (HTTP-In)", "Enabled": "True", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-WSDEVNT-In-TCP-NoScope", "DisplayName": "Network Discovery (WSD Events-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "RemoteSvcAdmin-RPCSS-In-TCP-NoScope", "DisplayName": "Remote Service Management (RPC-EPMAP)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "WMI-ASYNC-In-TCP-NoScope", "DisplayName": "Windows Management Instrumentation (ASync-In)", "Enabled": "False", "Direction": "Inbound", "Action": "Allow"}
+{"Name": "NETDIS-WSDEVNT-Out-TCP-NoScope", "DisplayName": "Network Discovery (WSD Events-Out)", "Enabled": "False", "Direction": "Outbound", "Action": "Allow"}

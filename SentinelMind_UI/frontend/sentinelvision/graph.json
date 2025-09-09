@@ -1,0 +1,30 @@
+{
+  "nodes": [
+    {"id":"user-laptop01","label":"Laptop"},
+    {"id":"skype-client","label":"Skype Client"},
+    {"id":"skype-server","label":"Skype Server"},
+    {"id":"hr-db","label":"HR Database"},
+    {"id":"fileshare01","label":"File Share"},
+    {"id":"dmz-gw","label":"DMZ Gateway"},
+    {"id":"web01","label":"Web Server"},
+    {"id":"siem01","label":"SIEM"},
+    {"id":"registry","label":"Registry"},
+    {"id":"ext-203.0.113.77","label":"External IP"}
+  ],
+  "edges": [
+    {"source":"user-laptop01","target":"skype-client","tactic":"Credential Access","technique":"T1110","stepNum":1,"note":"Multiple failed Skype logins from suspicious IP 198.51.100.23"},
+    {"source":"skype-client","target":"skype-server","tactic":"Credential Access","technique":"T1552","stepNum":2,"note":"Compromised Skype token reuse attempt on cloud service"},
+    {"source":"skype-client","target":"hr-db","tactic":"Lateral Movement","technique":"T1021","stepNum":3,"note":"RDP into HR Database from Skype process"},
+    {"source":"hr-db","target":"fileshare01","tactic":"Discovery","technique":"T1083","stepNum":4,"note":"Enumerated HR Shared via SMB"},
+    {"source":"fileshare01","target":"skype-client","tactic":"Exfiltration","technique":"T1041","stepNum":5,"note":"Sensitive HR docs exfiltrated via Skype file transfer"},
+    {"source":"skype-client","target":"dmz-gw","tactic":"Lateral Movement","technique":"T1021","stepNum":6,"note":"Pivoted into DMZ Gateway"},
+    {"source":"dmz-gw","target":"web01","tactic":"Execution","technique":"T1059","stepNum":7,"note":"Remote shell on Web Server"},
+    {"source":"web01","target":"ext-203.0.113.77","tactic":"Exfiltration","technique":"T1048","stepNum":8,"note":"Data sent externally"},
+    {"source":"web01","target":"siem01","tactic":"Defense Evasion","technique":"T1070","stepNum":9,"note":"Skype logs tampered"},
+    {"source":"user-laptop01","target":"registry","tactic":"Persistence","technique":"T1098","stepNum":10,"note":"Modified registry for persistence"}
+  ],
+  "meta": {
+    "type": "skype-incident",
+    "events": 50
+  }
+}

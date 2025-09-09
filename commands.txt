@@ -1,0 +1,6 @@
+go to cd backend:
+uvicorn app:app --reload --port 8000
+
+cd frontend:
+forensic_mind -> open html
+sentinel_vision -> open html

@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Dark Android theme - primary colors */
+    --background: 220 13% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 13% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 13% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 200 100% 60%;
+    --primary-foreground: 220 13% 8%;
+    --primary-glow: 200 100% 70%;
+
+    --secondary: 220 13% 16%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 13% 16%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 220 13% 16%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 13% 20%;
+    --input: 220 13% 16%;
+    --ring: 200 100% 60%;
+
+    /* Android app specific tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(200 100% 60%), hsl(200 100% 70%));
+    --gradient-card: linear-gradient(180deg, hsl(220 13% 12%), hsl(220 13% 14%));
+    --shadow-card: 0 4px 8px 0 hsl(220 13% 4% / 0.3), 0 2px 4px -1px hsl(220 13% 4% / 0.2);
+    --shadow-card-hover: 0 8px 16px 0 hsl(220 13% 4% / 0.4), 0 4px 8px -2px hsl(220 13% 4% / 0.3);
+    --shadow-button: 0 2px 8px 0 hsl(200 100% 60% / 0.3);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+  }
+
+  /* Keep same theme for consistency - Android dark theme is default */
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

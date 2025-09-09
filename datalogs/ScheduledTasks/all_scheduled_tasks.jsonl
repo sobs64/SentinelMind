@@ -1,0 +1,259 @@
+{"TaskName": "MDE_Advanced_Test_8bdd81b5", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MicrosoftEdgeUpdateTaskMachineCore{807C6980-834F-411A-ACF5-4FA489930ABE}", "TaskPath": "\\", "State": "Running", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MicrosoftEdgeUpdateTaskMachineUA{FB8108C4-9A5E-45F1-B8AB-0CD1A55D6DDB}", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Reporting Task-S-1-5-21-3536387592-484795968-114242157-1633", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Reporting Task-S-1-5-21-3536387592-484795968-114242157-1644", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Reporting Task-S-1-5-21-3536387592-484795968-114242157-1654", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Reporting Task-S-1-5-21-3536387592-484795968-114242157-1658", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Reporting Task-S-1-5-21-382297125-3180263876-1941408969-1001", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Standalone Update Task-S-1-5-21-3536387592-484795968-114242157-1633", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Standalone Update Task-S-1-5-21-3536387592-484795968-114242157-1644", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Standalone Update Task-S-1-5-21-3536387592-484795968-114242157-1654", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Standalone Update Task-S-1-5-21-3536387592-484795968-114242157-1658", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Standalone Update Task-S-1-5-21-382297125-3180263876-1941408969-1001", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Startup Task-S-1-5-21-3536387592-484795968-114242157-1633", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Startup Task-S-1-5-21-3536387592-484795968-114242157-1644", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Startup Task-S-1-5-21-3536387592-484795968-114242157-1654", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Startup Task-S-1-5-21-3536387592-484795968-114242157-1658", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OneDrive Startup Task-S-1-5-21-382297125-3180263876-1941408969-1001", "TaskPath": "\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SvcUpdater", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "TelemetryHost", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UpdaterServiceTask", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UpdaterTask_20250806_162551", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UpdaterTask_20250806_175454", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UpdaterTask_20250807_000612", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WindowsUpdaterSvc", "TaskPath": "\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": ".NET Framework NGEN v4.0.30319", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\", "State": "Ready", "Author": "", "Date": "2010-09-30T14:53:37.9516706", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": ".NET Framework NGEN v4.0.30319 64", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\", "State": "Ready", "Author": "", "Date": "2010-09-30T14:53:37.9516706", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": ".NET Framework NGEN v4.0.30319 64 Critical", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\", "State": "Disabled", "Author": "", "Date": "2010-09-30T14:53:37.9516706", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": ".NET Framework NGEN v4.0.30319 Critical", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\", "State": "Disabled", "Author": "", "Date": "2010-09-30T14:53:37.9516706", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RecoverabilityToastTask", "TaskPath": "\\Microsoft\\Windows\\AccountHealth\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "AD RMS Rights Policy Template Management (Automated)", "TaskPath": "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "2006-11-10T14:29:55.5851926", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "AD RMS Rights Policy Template Management (Manual)", "TaskPath": "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2006-11-10T14:29:55.5851926", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "EDP Policy Manager", "TaskPath": "\\Microsoft\\Windows\\AppID\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2015-02-09T10:54:13.9629482", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PolicyConverter", "TaskPath": "\\Microsoft\\Windows\\AppID\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "VerifiedPublisherCertStoreCheck", "TaskPath": "\\Microsoft\\Windows\\AppID\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MareBackup", "TaskPath": "\\Microsoft\\Windows\\Application Experience\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Microsoft Compatibility Appraiser", "TaskPath": "\\Microsoft\\Windows\\Application Experience\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Microsoft Compatibility Appraiser Exp", "TaskPath": "\\Microsoft\\Windows\\Application Experience\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PcaPatchDbTask", "TaskPath": "\\Microsoft\\Windows\\Application Experience\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SdbinstMergeDbTask", "TaskPath": "\\Microsoft\\Windows\\Application Experience\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "StartupAppTask", "TaskPath": "\\Microsoft\\Windows\\Application Experience\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "appuriverifierdaily", "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "appuriverifierinstall", "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CleanupTemporaryState", "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "DsSvcCleanup", "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Backup", "TaskPath": "\\Microsoft\\Windows\\AppListBackup\\", "State": "Ready", "Author": "$(@%SystemRoot%\\system32\\AppListBackupLauncher.dll,-600)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "BackupNonMaintenance", "TaskPath": "\\Microsoft\\Windows\\AppListBackup\\", "State": "Ready", "Author": "$(@%SystemRoot%\\system32\\AppListBackupLauncher.dll,-600)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Pre-staged app cleanup", "TaskPath": "\\Microsoft\\Windows\\AppxDeploymentClient\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UCPD velocity", "TaskPath": "\\Microsoft\\Windows\\AppxDeploymentClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Proxy", "TaskPath": "\\Microsoft\\Windows\\Autochk\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "BitLocker Encrypt All Drives", "TaskPath": "\\Microsoft\\Windows\\BitLocker\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "BitLocker MDM policy Refresh", "TaskPath": "\\Microsoft\\Windows\\BitLocker\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UninstallDeviceTask", "TaskPath": "\\Microsoft\\Windows\\Bluetooth\\", "State": "Ready", "Author": "Microsoft", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "BgTaskRegistrationMaintenanceTask", "TaskPath": "\\Microsoft\\Windows\\BrokerInfrastructure\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "maintenancetasks", "TaskPath": "\\Microsoft\\Windows\\capabilityaccessmanager\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "AikCertEnrollTask", "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CryptoPolicyTask", "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "KeyPreGenTask", "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SystemTask", "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UserTask", "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UserTask-Roam", "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ProactiveScan", "TaskPath": "\\Microsoft\\Windows\\Chkdsk\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SyspartRepair", "TaskPath": "\\Microsoft\\Windows\\Chkdsk\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "License Validation", "TaskPath": "\\Microsoft\\Windows\\Clip\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "2014-01-01T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "LicenseImdsIntegration", "TaskPath": "\\Microsoft\\Windows\\Clip\\", "State": "Disabled", "Author": "$(@%SystemRoot%\\system32\\fclip.exe,-100)", "Date": "2021-03-01T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CreateObjectTask", "TaskPath": "\\Microsoft\\Windows\\CloudExperienceHost\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Backup", "TaskPath": "\\Microsoft\\Windows\\CloudRestore\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Restore", "TaskPath": "\\Microsoft\\Windows\\CloudRestore\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UnifiedConsentSyncTask", "TaskPath": "\\Microsoft\\Windows\\ConsentUX\\UnifiedConsent\\", "State": "Ready", "Author": "$(@%systemRoot%\\system32\\unifiedconsent.dll,-102)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CmCleanup", "TaskPath": "\\Microsoft\\Windows\\Containers\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Consolidator", "TaskPath": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UsbCeip", "TaskPath": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Data Integrity Check And Scan", "TaskPath": "\\Microsoft\\Windows\\Data Integrity Scan\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Data Integrity Scan", "TaskPath": "\\Microsoft\\Windows\\Data Integrity Scan\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Data Integrity Scan for Crash Recovery", "TaskPath": "\\Microsoft\\Windows\\Data Integrity Scan\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ScheduledDefrag", "TaskPath": "\\Microsoft\\Windows\\Defrag\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Device", "TaskPath": "\\Microsoft\\Windows\\Device Information\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Device User", "TaskPath": "\\Microsoft\\Windows\\Device Information\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Driver Recovery on Reboot", "TaskPath": "\\Microsoft\\Windows\\Device Setup\\", "State": "Disabled", "Author": "$(@%SystemRoot%\\system32\\DeviceSetupManagerAPI.dll,-600)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Metadata Refresh", "TaskPath": "\\Microsoft\\Windows\\Device Setup\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "HandleCommand", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "HandleWnsCommand", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "IntegrityCheck", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "LocateCommandUserSession", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterDeviceAccountChange", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterDeviceLocationRightsChange", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterDevicePeriodic24", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterDevicePolicyChange", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterDeviceProtectionStateChanged", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterDeviceSettingChange", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegisterUserDevice", "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RecommendedTroubleshootingScanner", "TaskPath": "\\Microsoft\\Windows\\Diagnosis\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Scheduled", "TaskPath": "\\Microsoft\\Windows\\Diagnosis\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UnexpectedCodepath", "TaskPath": "\\Microsoft\\Windows\\Diagnosis\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "DirectXDatabaseUpdater", "TaskPath": "\\Microsoft\\Windows\\DirectX\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "DXGIAdapterCache", "TaskPath": "\\Microsoft\\Windows\\DirectX\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SilentCleanup", "TaskPath": "\\Microsoft\\Windows\\DiskCleanup\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Microsoft-Windows-DiskDiagnosticDataCollector", "TaskPath": "\\Microsoft\\Windows\\DiskDiagnostic\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Microsoft-Windows-DiskDiagnosticResolver", "TaskPath": "\\Microsoft\\Windows\\DiskDiagnostic\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Diagnostics", "TaskPath": "\\Microsoft\\Windows\\DiskFootprint\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "StorageSense", "TaskPath": "\\Microsoft\\Windows\\DiskFootprint\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "dusmtask", "TaskPath": "\\Microsoft\\Windows\\DUSM\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "EDP App Launch Task", "TaskPath": "\\Microsoft\\Windows\\EDP\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "EDP Auth Task", "TaskPath": "\\Microsoft\\Windows\\EDP\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "EDP Inaccessible Credentials Task", "TaskPath": "\\Microsoft\\Windows\\EDP\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "StorageCardEncryption Task", "TaskPath": "\\Microsoft\\Windows\\EDP\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ExploitGuard MDM policy Refresh", "TaskPath": "\\Microsoft\\Windows\\ExploitGuard\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "DmClient", "TaskPath": "\\Microsoft\\Windows\\Feedback\\Siuf\\", "State": "Ready", "Author": "Microsoft Windows Feedback", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "DmClientOnScenarioDownload", "TaskPath": "\\Microsoft\\Windows\\Feedback\\Siuf\\", "State": "Ready", "Author": "Microsoft Windows Feedback", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Property Definition Sync", "TaskPath": "\\Microsoft\\Windows\\File Classification Infrastructure\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "File History (maintenance mode)", "TaskPath": "\\Microsoft\\Windows\\FileHistory\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2010-08-12T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "BootstrapUsageDataReporting", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "GovernedFeatureUsageProcessing", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ReconcileConfigs", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ReconcileFeatures", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UsageDataFlushing", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UsageDataReceiver", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UsageDataReporting", "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RefreshCache", "TaskPath": "\\Microsoft\\Windows\\Flighting\\OneSettings\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "{3E0A038B-D834-4930-9981-E89C9BFF83AA}", "TaskPath": "\\Microsoft\\Windows\\GroupPolicy\\", "State": "Ready", "Author": "AVIRUP-1$", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "{A7719E0F-10DB-4640-AD8C-490CC6AD5202}", "TaskPath": "\\Microsoft\\Windows\\GroupPolicy\\", "State": "Ready", "Author": "AVIRUP-1$", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Monitoring", "TaskPath": "\\Microsoft\\Windows\\Hotpatch\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "InputSettingsRestoreDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "LocalUserSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MouseSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PenSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RemoteMouseSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RemotePenSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RemoteTouchpadSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "syncpensettings", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "TouchpadSyncDataAvailable", "TaskPath": "\\Microsoft\\Windows\\input\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RestoreDevice", "TaskPath": "\\Microsoft\\Windows\\InstallService\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ScanForUpdates", "TaskPath": "\\Microsoft\\Windows\\InstallService\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ScanForUpdatesAsUser", "TaskPath": "\\Microsoft\\Windows\\InstallService\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SmartRetry", "TaskPath": "\\Microsoft\\Windows\\InstallService\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WakeUpAndContinueUpdates", "TaskPath": "\\Microsoft\\Windows\\InstallService\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WakeUpAndScanForUpdates", "TaskPath": "\\Microsoft\\Windows\\InstallService\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Synchronize Language Settings", "TaskPath": "\\Microsoft\\Windows\\International\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "La57Cleanup", "TaskPath": "\\Microsoft\\Windows\\Kernel\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Installation", "TaskPath": "\\Microsoft\\Windows\\LanguageComponentsInstaller\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ReconcileLanguageResources", "TaskPath": "\\Microsoft\\Windows\\LanguageComponentsInstaller\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Uninstallation", "TaskPath": "\\Microsoft\\Windows\\LanguageComponentsInstaller\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "TempSignedLicenseExchange", "TaskPath": "\\Microsoft\\Windows\\License Manager\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WindowsActionDialog", "TaskPath": "\\Microsoft\\Windows\\Location\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WinSAT", "TaskPath": "\\Microsoft\\Windows\\Maintenance\\", "State": "Ready", "Author": "Microsoft", "Date": "2008-02-25T19:15:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "DetectHardwareChange", "TaskPath": "\\Microsoft\\Windows\\Management\\Autopilot\\", "State": "Disabled", "Author": "$(@%SystemRoot%\\system32\\Autopilot.dll,-600)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RemediateHardwareChange", "TaskPath": "\\Microsoft\\Windows\\Management\\Autopilot\\", "State": "Disabled", "Author": "$(@%SystemRoot%\\system32\\Autopilot.dll,-600)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Cellular", "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Logon", "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MdmDiagnosticsCleanup", "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Retry", "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RunOnReboot", "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MapsToastTask", "TaskPath": "\\Microsoft\\Windows\\Maps\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2014-11-05T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MapsUpdateTask", "TaskPath": "\\Microsoft\\Windows\\Maps\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "2014-11-05T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ProcessMemoryDiagnosticEvents", "TaskPath": "\\Microsoft\\Windows\\MemoryDiagnostic\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RunFullMemoryDiagnostic", "TaskPath": "\\Microsoft\\Windows\\MemoryDiagnostic\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "LPRemove", "TaskPath": "\\Microsoft\\Windows\\MUI\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SystemSoundsService", "TaskPath": "\\Microsoft\\Windows\\Multimedia\\", "State": "Running", "Author": "", "Date": "2005-06-23T13:48:00-08:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "NcsiIdentifyUserProxies", "TaskPath": "\\Microsoft\\Windows\\Network Connectivity Status Indicator\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WiFiTask", "TaskPath": "\\Microsoft\\Windows\\NlaSvc\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Background Synchronization", "TaskPath": "\\Microsoft\\Windows\\Offline Files\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Logon Synchronization", "TaskPath": "\\Microsoft\\Windows\\Offline Files\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RequestTrace", "TaskPath": "\\Microsoft\\Windows\\PerformanceTrace\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Secure-Boot-Update", "TaskPath": "\\Microsoft\\Windows\\PI\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2012-02-07T16:39:20", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Sqm-Tasks", "TaskPath": "\\Microsoft\\Windows\\PI\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2011-07-22T00:00:00.8844064", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Device Install Group Policy", "TaskPath": "\\Microsoft\\Windows\\Plug and Play\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Device Install Reboot Required", "TaskPath": "\\Microsoft\\Windows\\Plug and Play\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Sysprep Generalize Drivers", "TaskPath": "\\Microsoft\\Windows\\Plug and Play\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "AnalyzeSystem", "TaskPath": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "EduPrintProv", "TaskPath": "\\Microsoft\\Windows\\Printing\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PrinterCleanupTask", "TaskPath": "\\Microsoft\\Windows\\Printing\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PrintJobCleanupTask", "TaskPath": "\\Microsoft\\Windows\\Printing\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "LoginCheck", "TaskPath": "\\Microsoft\\Windows\\PushToInstall\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Registration", "TaskPath": "\\Microsoft\\Windows\\PushToInstall\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MobilityManager", "TaskPath": "\\Microsoft\\Windows\\Ras\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "VerifyWinRE", "TaskPath": "\\Microsoft\\Windows\\RecoveryEnvironment\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Initialization", "TaskPath": "\\Microsoft\\Windows\\ReFsDedupSvc\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RegIdleBackup", "TaskPath": "\\Microsoft\\Windows\\Registry\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "RemoteAssistanceTask", "TaskPath": "\\Microsoft\\Windows\\RemoteAssistance\\", "State": "Ready", "Author": "Microsoft", "Date": "2005-11-08T17:18:32", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OOBEFodSetup", "TaskPath": "\\Microsoft\\Windows\\Servicing\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "StartComponentCleanup", "TaskPath": "\\Microsoft\\Windows\\Servicing\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Account Cleanup", "TaskPath": "\\Microsoft\\Windows\\SharedPC\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CreateObjectTask", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "FamilySafetyMonitor", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "FamilySafetyRefreshTask", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "IndexerAutomaticMaintenance", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ThemeAssetTask_SyncFODState", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ThemesSyncedImageDownload", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UpdateUserPictureTask", "TaskPath": "\\Microsoft\\Windows\\Shell\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SvcRestartTask", "TaskPath": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SvcRestartTaskLogon", "TaskPath": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SvcRestartTaskNetwork", "TaskPath": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SpaceAgentTask", "TaskPath": "\\Microsoft\\Windows\\SpacePort\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SpaceManagerTask", "TaskPath": "\\Microsoft\\Windows\\SpacePort\\", "State": "Ready", "Author": "$(@%SystemRoot%\\system32\\spaceman.exe,-2)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SpeechModelDownloadTask", "TaskPath": "\\Microsoft\\Windows\\Speech\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MaintenanceTasks", "TaskPath": "\\Microsoft\\Windows\\StateRepository\\", "State": "Ready", "Author": "$(@%SystemRoot%\\system32\\Windows.StateRepositoryClient.dll,-600)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Storage Tiers Management Initialization", "TaskPath": "\\Microsoft\\Windows\\Storage Tiers Management\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Storage Tiers Optimization", "TaskPath": "\\Microsoft\\Windows\\Storage Tiers Management\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "EnableLicenseAcquisition", "TaskPath": "\\Microsoft\\Windows\\Subscription\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2016-01-01T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "LicenseAcquisition", "TaskPath": "\\Microsoft\\Windows\\Subscription\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "2016-01-01T00:00:00", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PowerGridForecastTask", "TaskPath": "\\Microsoft\\Windows\\Sustainability\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SustainabilityTelemetry", "TaskPath": "\\Microsoft\\Windows\\Sustainability\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "HybridDriveCachePrepopulate", "TaskPath": "\\Microsoft\\Windows\\Sysmain\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "HybridDriveCacheRebalance", "TaskPath": "\\Microsoft\\Windows\\Sysmain\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ResPriStaticDbSync", "TaskPath": "\\Microsoft\\Windows\\Sysmain\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WsSwapAssessmentTask", "TaskPath": "\\Microsoft\\Windows\\Sysmain\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SR", "TaskPath": "\\Microsoft\\Windows\\SystemRestore\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Interactive", "TaskPath": "\\Microsoft\\Windows\\Task Manager\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MsCtfMonitor", "TaskPath": "\\Microsoft\\Windows\\TextServicesFramework\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ForceSynchronizeTime", "TaskPath": "\\Microsoft\\Windows\\Time Synchronization\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SynchronizeTime", "TaskPath": "\\Microsoft\\Windows\\Time Synchronization\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "SynchronizeTimeZone", "TaskPath": "\\Microsoft\\Windows\\Time Zone\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2013-01-10T16:32:04.2837388", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Tpm-HASCertRetr", "TaskPath": "\\Microsoft\\Windows\\TPM\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2015-02-16T17:49:20.8844064", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Tpm-Maintenance", "TaskPath": "\\Microsoft\\Windows\\TPM\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2010-06-10T17:49:20.8844064", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Tpm-PreAttestationHealthCheck", "TaskPath": "\\Microsoft\\Windows\\TPM\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "2023-12-01T17:49:20.8844064", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Report policies", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Schedule Maintenance Work", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Schedule Scan", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Schedule Scan Static Task", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Schedule Wake To Work", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Schedule Work", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Start Oobe Expedite Work", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "StartOobeAppsScanAfterUpdate", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "StartOobeAppsScan_LicenseAccepted", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UIEOrchestrator", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "$(@%systemRoot%\\system32\\UIEOrchestrator.exe,-103)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "USO_UxBroker", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UUS Failover Task", "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UPnPHostConfig", "TaskPath": "\\Microsoft\\Windows\\UPnP\\", "State": "Ready", "Author": "Microsoft", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Usb-Notifications", "TaskPath": "\\Microsoft\\Windows\\USB\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "HiveUploadTask", "TaskPath": "\\Microsoft\\Windows\\User Profile Service\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PerformRemediation", "TaskPath": "\\Microsoft\\Windows\\WaaSMedic\\", "State": "Ready", "Author": "$(@%systemroot%\\system32\\WaasMedicSvcImpl.dll,-102)", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WiFiTask", "TaskPath": "\\Microsoft\\Windows\\WCM\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "ResolutionHost", "TaskPath": "\\Microsoft\\Windows\\WDI\\", "State": "Running", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Windows Defender Cache Maintenance", "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Windows Defender Cleanup", "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Windows Defender Scheduled Scan", "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Windows Defender Verification", "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "QueueReporting", "TaskPath": "\\Microsoft\\Windows\\Windows Error Reporting\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "BfeOnServiceStartTypeChange", "TaskPath": "\\Microsoft\\Windows\\Windows Filtering Platform\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "UpdateLibrary", "TaskPath": "\\Microsoft\\Windows\\Windows Media Sharing\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "InitialConfiguration", "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\Recall\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "PolicyConfiguration", "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\Recall\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "InitialConfiguration", "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\Settings\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Calibration Loader", "TaskPath": "\\Microsoft\\Windows\\WindowsColorSystem\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Refresh Group Policy Cache", "TaskPath": "\\Microsoft\\Windows\\WindowsUpdate\\", "State": "Ready", "Author": "Microsoft Corporation.", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Scheduled Start", "TaskPath": "\\Microsoft\\Windows\\WindowsUpdate\\", "State": "Ready", "Author": "Microsoft Corporation.", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CacheTask", "TaskPath": "\\Microsoft\\Windows\\Wininet\\", "State": "Running", "Author": "Microsoft", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "CDSSync", "TaskPath": "\\Microsoft\\Windows\\WlanSvc\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "MoProfileManagement", "TaskPath": "\\Microsoft\\Windows\\WlanSvc\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WIM-Hash-Management", "TaskPath": "\\Microsoft\\Windows\\WOF\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "WIM-Hash-Validation", "TaskPath": "\\Microsoft\\Windows\\WOF\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Work Folders Logon Synchronization", "TaskPath": "\\Microsoft\\Windows\\Work Folders\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Work Folders Maintenance Work", "TaskPath": "\\Microsoft\\Windows\\Work Folders\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Automatic-Device-Join", "TaskPath": "\\Microsoft\\Windows\\Workplace Join\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Device-Sync", "TaskPath": "\\Microsoft\\Windows\\Workplace Join\\", "State": "Disabled", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "Recovery-Check", "TaskPath": "\\Microsoft\\Windows\\Workplace Join\\", "State": "Disabled", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "NotificationTask", "TaskPath": "\\Microsoft\\Windows\\WwanSvc\\", "State": "Ready", "Author": "Microsoft Corporation", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "OobeDiscovery", "TaskPath": "\\Microsoft\\Windows\\WwanSvc\\", "State": "Ready", "Author": "", "Date": "", "LastRunTime": "", "NextRunTime": ""}
+{"TaskName": "XblGameSaveTask", "TaskPath": "\\Microsoft\\XblGameSave\\", "State": "Ready", "Author": "Microsoft", "Date": "", "LastRunTime": "", "NextRunTime": ""}

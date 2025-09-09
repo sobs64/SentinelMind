@@ -1,0 +1,1 @@
+{"Name": "SCM Event Log Filter", "Query": "select * from MSFT_SCMEventLogEvent", "CreatorSID": "System.Byte[]"}

@@ -1,0 +1,18 @@
+{"Timestamp": "07-08-2025 10:12:03", "Source": "Registry", "Key": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon", "Value": "Userinit=malware.exe"}
+{"Timestamp": "07-08-2025 10:12:04", "Source": "Registry", "Key": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run", "Value": "C:\\Users\\Public\\svhost.exe"}
+{"Timestamp": "07-08-2025 10:13:10", "Source": "Services", "ServiceName": "MalService", "Path": "C:\\Windows\\System32\\malsvc.exe", "StartType": "Auto"}
+{"Timestamp": "07-08-2025 10:14:15", "Source": "WMI", "Event": "Subscription Created", "Filter": "SELECT * FROM __InstanceModificationEvent WITHIN 60", "Consumer": "powershell.exe -nop -enc ..."}
+{"Timestamp": "07-08-2025 10:20:44", "Source": "EventLogs", "Id": "4624", "Message": "Successful logon by account=admin from 192.168.1.45 (LogonType=3)"}
+{"Timestamp": "07-08-2025 10:21:02", "Source": "EventLogs", "Id": "4625", "Message": "Failed logon attempt account=DomainAdmin from 106.213.84.36 (LogonType=10)"}
+{"Timestamp": "07-08-2025 10:23:10", "Source": "EventLogs", "Id": "4672", "Message": "Special privileges assigned to new logon: admin"}
+{"Timestamp": "07-08-2025 10:25:18", "Source": "EventLogs", "Id": "7045", "Message": "A new service was installed: EvilSvc (binpath=cmd.exe /c powershell -nop -enc ...)"}
+{"Timestamp": "07-08-2025 10:30:55", "Source": "Firewall", "Rule": "L2TP-Out", "Action": "Allow", "Direction": "Outbound", "DestinationIP": "203.0.113.45"}
+{"Timestamp": "07-08-2025 10:32:12", "Source": "Firewall", "Rule": "UPnP-Out", "Action": "Allow", "Direction": "Outbound", "DestinationIP": "198.51.100.23"}
+{"Timestamp": "07-08-2025 10:35:42", "Source": "FileSystem", "Event": "File Modified", "Details": "cryptsp.dll tampered"}
+{"Timestamp": "07-08-2025 10:36:00", "Source": "FileSystem", "Event": "File Created", "Details": "C:\\Users\\Public\\RESTORE_FILES.txt"}
+{"Timestamp": "07-08-2025 10:38:14", "Source": "EventLogs", "Id": "5140", "Message": "A network share was accessed: \\\\192.168.1.55\\C$"}
+{"Timestamp": "07-08-2025 10:39:22", "Source": "EventLogs", "Id": "4624", "Message": "Successful RDP logon by account=guest from 192.168.1.99 (LogonType=10)"}
+{"Timestamp": "07-08-2025 10:41:45", "Source": "EventLogs", "Id": "4625", "Message": "Failed SMB logon attempt from 172.16.2.5 using account=ITAdmin"}
+{"Timestamp": "07-08-2025 10:45:30", "Source": "Process", "CommandLine": "powershell.exe -enc <Base64 C2 beacon>"}
+{"Timestamp": "07-08-2025 10:46:01", "Source": "Network", "DestinationIP": "45.77.22.10", "DestinationPort": "443", "Process": "svhost.exe"}
+{"Timestamp": "07-08-2025 10:50:00", "Source": "EventLogs", "Id": "1102", "Message": "The audit log was cleared"}

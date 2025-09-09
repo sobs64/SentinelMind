@@ -1,0 +1,23 @@
+{"TaskName": ".NET Framework NGEN v4.0.30319", "Date": "2010-09-30T14:53:37.9516706", "Author": "", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\"}
+{"TaskName": ".NET Framework NGEN v4.0.30319 64", "Date": "2010-09-30T14:53:37.9516706", "Author": "", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\"}
+{"TaskName": ".NET Framework NGEN v4.0.30319 64 Critical", "Date": "2010-09-30T14:53:37.9516706", "Author": "", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\"}
+{"TaskName": ".NET Framework NGEN v4.0.30319 Critical", "Date": "2010-09-30T14:53:37.9516706", "Author": "", "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\"}
+{"TaskName": "AD RMS Rights Policy Template Management (Automated)", "Date": "2006-11-10T14:29:55.5851926", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\"}
+{"TaskName": "AD RMS Rights Policy Template Management (Manual)", "Date": "2006-11-10T14:29:55.5851926", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\"}
+{"TaskName": "EDP Policy Manager", "Date": "2015-02-09T10:54:13.9629482", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\AppID\\"}
+{"TaskName": "License Validation", "Date": "2014-01-01T00:00:00", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Clip\\"}
+{"TaskName": "LicenseImdsIntegration", "Date": "2021-03-01T00:00:00", "Author": "$(@%SystemRoot%\\system32\\fclip.exe,-100)", "TaskPath": "\\Microsoft\\Windows\\Clip\\"}
+{"TaskName": "File History (maintenance mode)", "Date": "2010-08-12T00:00:00", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\FileHistory\\"}
+{"TaskName": "WinSAT", "Date": "2008-02-25T19:15:00", "Author": "Microsoft", "TaskPath": "\\Microsoft\\Windows\\Maintenance\\"}
+{"TaskName": "MapsToastTask", "Date": "2014-11-05T00:00:00", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Maps\\"}
+{"TaskName": "MapsUpdateTask", "Date": "2014-11-05T00:00:00", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Maps\\"}
+{"TaskName": "SystemSoundsService", "Date": "2005-06-23T13:48:00-08:00", "Author": "", "TaskPath": "\\Microsoft\\Windows\\Multimedia\\"}
+{"TaskName": "Secure-Boot-Update", "Date": "2012-02-07T16:39:20", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\PI\\"}
+{"TaskName": "Sqm-Tasks", "Date": "2011-07-22T00:00:00.8844064", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\PI\\"}
+{"TaskName": "RemoteAssistanceTask", "Date": "2005-11-08T17:18:32", "Author": "Microsoft", "TaskPath": "\\Microsoft\\Windows\\RemoteAssistance\\"}
+{"TaskName": "EnableLicenseAcquisition", "Date": "2016-01-01T00:00:00", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Subscription\\"}
+{"TaskName": "LicenseAcquisition", "Date": "2016-01-01T00:00:00", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Subscription\\"}
+{"TaskName": "SynchronizeTimeZone", "Date": "2013-01-10T16:32:04.2837388", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\Time Zone\\"}
+{"TaskName": "Tpm-HASCertRetr", "Date": "2015-02-16T17:49:20.8844064", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\TPM\\"}
+{"TaskName": "Tpm-Maintenance", "Date": "2010-06-10T17:49:20.8844064", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\TPM\\"}
+{"TaskName": "Tpm-PreAttestationHealthCheck", "Date": "2023-12-01T17:49:20.8844064", "Author": "Microsoft Corporation", "TaskPath": "\\Microsoft\\Windows\\TPM\\"}

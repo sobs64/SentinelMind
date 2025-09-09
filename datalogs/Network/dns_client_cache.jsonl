@@ -1,0 +1,7 @@
+{"Name": "161.52.168.192.in-addr.arpa.", "Type": "12", "TimeToLive": "591609", "Data": "red-vm.alex.ibm.com"}
+{"Name": "", "Type": "28", "TimeToLive": "0", "Data": ""}
+{"Name": "firewall03_ew4k4.ibm.com", "Type": "1", "TimeToLive": "591609", "Data": "20.115.224.42"}
+{"Name": "red-vm.alex.ibm.com", "Type": "1", "TimeToLive": "591609", "Data": "192.168.52.161"}
+{"Name": "", "Type": "28", "TimeToLive": "0", "Data": ""}
+{"Name": "offense-AD.offense-AD.com", "Type": "1", "TimeToLive": "1220", "Data": "192.168.52.143"}
+{"Name": "42.224.115.20.in-addr.arpa.", "Type": "12", "TimeToLive": "591609", "Data": "firewall03_ew4k4.ibm.com"}

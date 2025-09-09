@@ -1,0 +1,15 @@
+{
+  "name": "sentinelmind",
+  "version": "1.0.0",
+  "description": "Sentinel Mind Security Dashboard",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Swaraj Kumar Sahu",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}

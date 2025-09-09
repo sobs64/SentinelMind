@@ -1,0 +1,4 @@
+{"Name": "Sense", "DisplayName": "Windows Defender Advanced Threat Protection Service", "PathName": "\"C:\\Program Files\\Windows Defender Advanced Threat Protection\\MsSense.exe\"", "StartMode": "Auto", "State": "Running"}
+{"Name": "VGAuthService", "DisplayName": "VMware Alias Manager and Ticket Service", "PathName": "\"C:\\Program Files\\VMware\\VMware Tools\\VMware VGAuth\\VGAuthService.exe\"", "StartMode": "Auto", "State": "Running"}
+{"Name": "VMTools", "DisplayName": "VMware Tools", "PathName": "\"C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe\"", "StartMode": "Auto", "State": "Running"}
+{"Name": "WMPNetworkSvc", "DisplayName": "Windows Media Player Network Sharing Service", "PathName": "\"C:\\Program Files\\Windows Media Player\\wmpnetwk.exe\"", "StartMode": "Manual", "State": "Stopped"}

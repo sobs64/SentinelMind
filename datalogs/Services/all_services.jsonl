@@ -1,0 +1,269 @@
+{"Name": "AarSvc_16b77d", "DisplayName": "Agent Activation Runtime_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "ALG", "DisplayName": "Application Layer Gateway Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "AppIDSvc", "DisplayName": "Application Identity", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "Appinfo", "DisplayName": "Application Information", "Status": "Running", "StartType": "Manual"}
+{"Name": "AppMgmt", "DisplayName": "Application Management", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "AppReadiness", "DisplayName": "App Readiness", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "AppVClient", "DisplayName": "Microsoft App-V Client", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "AppXSvc", "DisplayName": "AppX Deployment Service (AppXSVC)", "Status": "Running", "StartType": "Manual"}
+{"Name": "ApxSvc", "DisplayName": "Windows Virtual Audio Device Proxy Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "AssignedAccessManagerSvc", "DisplayName": "AssignedAccessManager Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "AudioEndpointBuilder", "DisplayName": "Windows Audio Endpoint Builder", "Status": "Running", "StartType": "Automatic"}
+{"Name": "Audiosrv", "DisplayName": "Windows Audio", "Status": "Running", "StartType": "Automatic"}
+{"Name": "autotimesvc", "DisplayName": "Cellular Time", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "AxInstSV", "DisplayName": "ActiveX Installer (AxInstSV)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "BcastDVRUserService_16b77d", "DisplayName": "GameDVR and Broadcast User Service_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "BDESVC", "DisplayName": "BitLocker Drive Encryption Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "BFE", "DisplayName": "Base Filtering Engine", "Status": "Running", "StartType": "Automatic"}
+{"Name": "BITS", "DisplayName": "Background Intelligent Transfer Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "BluetoothUserService_16b77d", "DisplayName": "Bluetooth User Support Service_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "BrokerInfrastructure", "DisplayName": "Background Tasks Infrastructure Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "BTAGService", "DisplayName": "Bluetooth Audio Gateway Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "BthAvctpSvc", "DisplayName": "AVCTP service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "bthserv", "DisplayName": "Bluetooth Support Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "camsvc", "DisplayName": "Capability Access Manager Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "CaptureService_16b77d", "DisplayName": "CaptureService_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "cbdhsvc_16b77d", "DisplayName": "Clipboard User Service_16b77d", "Status": "Running", "StartType": "Automatic"}
+{"Name": "CDPSvc", "DisplayName": "Connected Devices Platform Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "CDPUserSvc_16b77d", "DisplayName": "Connected Devices Platform User Service_16b77d", "Status": "Running", "StartType": "Automatic"}
+{"Name": "CertPropSvc", "DisplayName": "Certificate Propagation", "Status": "Running", "StartType": "Manual"}
+{"Name": "ClipSVC", "DisplayName": "Client Licence Service (ClipSVC)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "CloudBackupRestoreSvc_16b77d", "DisplayName": "Cloud Backup and Restore Service_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "cloudidsvc", "DisplayName": "Microsoft Cloud Identity Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "COMSysApp", "DisplayName": "COM+ System Application", "Status": "Running", "StartType": "Manual"}
+{"Name": "ConsentUxUserSvc_16b77d", "DisplayName": "ConsentUX User Service_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "CoreMessagingRegistrar", "DisplayName": "CoreMessaging", "Status": "Running", "StartType": "Automatic"}
+{"Name": "CredentialEnrollmentManagerUserSvc_16b77d", "DisplayName": "CredentialEnrollmentManagerUserSvc_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "CryptSvc", "DisplayName": "Cryptographic Services", "Status": "Running", "StartType": "Automatic"}
+{"Name": "CscService", "DisplayName": "Offline Files", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DcomLaunch", "DisplayName": "DCOM Server Process Launcher", "Status": "Running", "StartType": "Automatic"}
+{"Name": "dcsvc", "DisplayName": "Declared Configuration(DC) service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "defragsvc", "DisplayName": "Optimise drives", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DeviceAssociationBrokerSvc_16b77d", "DisplayName": "DeviceAssociationBroker_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DeviceAssociationService", "DisplayName": "Device Association Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DeviceInstall", "DisplayName": "Device Install Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DevicePickerUserSvc_16b77d", "DisplayName": "DevicePicker_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DevicesFlowUserSvc_16b77d", "DisplayName": "DevicesFlow_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DevQueryBroker", "DisplayName": "DevQuery Background Discovery Broker", "Status": "Running", "StartType": "Manual"}
+{"Name": "Dhcp", "DisplayName": "DHCP Client", "Status": "Running", "StartType": "Automatic"}
+{"Name": "diagsvc", "DisplayName": "Diagnostic Execution Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DiagTrack", "DisplayName": "Connected User Experiences and Telemetry", "Status": "Running", "StartType": "Automatic"}
+{"Name": "DialogBlockingService", "DisplayName": "DialogBlockingService", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "DispBrokerDesktopSvc", "DisplayName": "Display Policy Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "DisplayEnhancementService", "DisplayName": "Display Enhancement Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "DmEnrollmentSvc", "DisplayName": "Device Management Enrollment Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "dmwappushservice", "DisplayName": "Device Management Wireless Application Protocol (WAP) Push message Routing Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "Dnscache", "DisplayName": "DNS Client", "Status": "Running", "StartType": "Automatic"}
+{"Name": "DoSvc", "DisplayName": "Delivery Optimization", "Status": "Stopped", "StartType": "Automatic"}
+{"Name": "dot3svc", "DisplayName": "Wired AutoConfig", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DPS", "DisplayName": "Diagnostic Policy Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "DsmSvc", "DisplayName": "Device Setup Manager", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DsSvc", "DisplayName": "Data Sharing Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "DusmSvc", "DisplayName": "Data Usage", "Status": "Running", "StartType": "Automatic"}
+{"Name": "EapHost", "DisplayName": "Extensible Authentication Protocol", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "edgeupdate", "DisplayName": "Microsoft Edge Update Service (edgeupdate)", "Status": "Stopped", "StartType": "Automatic"}
+{"Name": "edgeupdatem", "DisplayName": "Microsoft Edge Update Service (edgeupdatem)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "EFS", "DisplayName": "Encrypting File System (EFS)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "embeddedmode", "DisplayName": "Embedded Mode", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "EntAppSvc", "DisplayName": "Enterprise App Management Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "EventLog", "DisplayName": "Windows Event Log", "Status": "Running", "StartType": "Automatic"}
+{"Name": "EventSystem", "DisplayName": "COM+ Event System", "Status": "Running", "StartType": "Automatic"}
+{"Name": "fdPHost", "DisplayName": "Function Discovery Provider Host", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "FDResPub", "DisplayName": "Function Discovery Resource Publication", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "fhsvc", "DisplayName": "File History Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "FontCache", "DisplayName": "Windows Font Cache Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "FrameServer", "DisplayName": "Windows Camera Frame Server", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "FrameServerMonitor", "DisplayName": "Windows Camera Frame Server Monitor", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "GameInputSvc", "DisplayName": "GameInput Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "gpsvc", "DisplayName": "Group Policy Client", "Status": "Running", "StartType": "Automatic"}
+{"Name": "GraphicsPerfSvc", "DisplayName": "GraphicsPerfSvc", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "hidserv", "DisplayName": "Human Interface Device Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "hpatchmon", "DisplayName": "Hotpatch Monitoring Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "HvHost", "DisplayName": "HV Host Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "icssvc", "DisplayName": "Windows Mobile Hotspot Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "IKEEXT", "DisplayName": "IKE and AuthIP IPsec Keying Modules", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "InstallService", "DisplayName": "Microsoft Store Install Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "InventorySvc", "DisplayName": "Inventory and Compatibility Appraisal service", "Status": "Stopped", "StartType": "Automatic"}
+{"Name": "iphlpsvc", "DisplayName": "IP Helper", "Status": "Running", "StartType": "Automatic"}
+{"Name": "IpxlatCfgSvc", "DisplayName": "IP Translation Configuration Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "KeyIso", "DisplayName": "CNG Key Isolation", "Status": "Running", "StartType": "Manual"}
+{"Name": "KtmRm", "DisplayName": "KtmRm for Distributed Transaction Coordinator", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "LanmanServer", "DisplayName": "Server", "Status": "Running", "StartType": "Automatic"}
+{"Name": "LanmanWorkstation", "DisplayName": "Workstation", "Status": "Running", "StartType": "Automatic"}
+{"Name": "lfsvc", "DisplayName": "Geolocation Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "LicenseManager", "DisplayName": "Windows License Manager Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "lltdsvc", "DisplayName": "Link-Layer Topology Discovery Mapper", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "lmhosts", "DisplayName": "TCP/IP NetBIOS Helper", "Status": "Running", "StartType": "Manual"}
+{"Name": "LocalKdc", "DisplayName": "Kerberos Local Key Distribution Center", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "LSM", "DisplayName": "Local Session Manager", "Status": "Running", "StartType": "Automatic"}
+{"Name": "LxpSvc", "DisplayName": "Language Experience Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "MapsBroker", "DisplayName": "Downloaded Maps Manager", "Status": "Stopped", "StartType": "Automatic"}
+{"Name": "McmSvc", "DisplayName": "This service provides profile management for mobile connectivity modules", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "McpManagementService", "DisplayName": "McpManagementService", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "MDCoreSvc", "DisplayName": "Microsoft Defender Core Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "MessagingService_16b77d", "DisplayName": "MessagingService_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "MicrosoftEdgeElevationService", "DisplayName": "Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "mpssvc", "DisplayName": "Windows Defender Firewall", "Status": "Running", "StartType": "Automatic"}
+{"Name": "MSDTC", "DisplayName": "Distributed Transaction Coordinator", "Status": "Running", "StartType": "Manual"}
+{"Name": "MSiSCSI", "DisplayName": "Microsoft iSCSI Initiator Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "msiserver", "DisplayName": "Windows Installer", "Status": "Running", "StartType": "Manual"}
+{"Name": "MsKeyboardFilter", "DisplayName": "Microsoft Keyboard Filter", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "NaturalAuthentication", "DisplayName": "Natural Authentication", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "NcaSvc", "DisplayName": "Network Connectivity Assistant", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "NcbService", "DisplayName": "Network Connection Broker", "Status": "Running", "StartType": "Manual"}
+{"Name": "NcdAutoSetup", "DisplayName": "Network Connected Devices Auto-Setup", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "Netlogon", "DisplayName": "Netlogon", "Status": "Running", "StartType": "Automatic"}
+{"Name": "Netman", "DisplayName": "Network Connections", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "netprofm", "DisplayName": "Network List Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "NetSetupSvc", "DisplayName": "Network Setup Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "NetTcpPortSharing", "DisplayName": "Net.Tcp Port Sharing Service", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "NgcCtnrSvc", "DisplayName": "Microsoft Passport Container", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "NgcSvc", "DisplayName": "Microsoft Passport", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "NlaSvc", "DisplayName": "Network Location Awareness", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "NPSMSvc_16b77d", "DisplayName": "Now Playing Session Manager Service_16b77d", "Status": "Running", "StartType": "Manual"}
+{"Name": "nsi", "DisplayName": "Network Store Interface Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "OneSyncSvc_16b77d", "DisplayName": "Sync Host_16b77d", "Status": "Running", "StartType": "Automatic"}
+{"Name": "P9RdrService_16b77d", "DisplayName": "P9RdrService_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PcaSvc", "DisplayName": "Program Compatibility Assistant Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "PeerDistSvc", "DisplayName": "BranchCache", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PenService_16b77d", "DisplayName": "PenService_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "perceptionsimulation", "DisplayName": "Windows Perception Simulation Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PerfHost", "DisplayName": "Performance Counter DLL Host", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PhoneSvc", "DisplayName": "Phone Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PimIndexMaintenanceSvc_16b77d", "DisplayName": "Contact Data_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "pla", "DisplayName": "Performance Logs & Alerts", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PlugPlay", "DisplayName": "Plug and Play", "Status": "Running", "StartType": "Manual"}
+{"Name": "PolicyAgent", "DisplayName": "IPsec Policy Agent", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "Power", "DisplayName": "Power", "Status": "Running", "StartType": "Automatic"}
+{"Name": "PrintDeviceConfigurationService", "DisplayName": "Print Device Configuration Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PrintNotify", "DisplayName": "Printer Extensions and Notifications", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PrintScanBrokerService", "DisplayName": "PrintScanBrokerService", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PrintWorkflowUserSvc_16b77d", "DisplayName": "PrintWorkflow_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "ProfSvc", "DisplayName": "User Profile Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "PSEXESVC", "DisplayName": "PSEXESVC", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "PushToInstall", "DisplayName": "Windows PushToInstall Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "QWAVE", "DisplayName": "Quality Windows Audio Video Experience", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "RasAuto", "DisplayName": "Remote Access Auto Connection Manager", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "RasMan", "DisplayName": "Remote Access Connection Manager", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "refsdedupsvc", "DisplayName": "ReFS Dedup Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "RemoteAccess", "DisplayName": "Routing and Remote Access", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "RemoteRegistry", "DisplayName": "Remote Registry", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "RetailDemo", "DisplayName": "Retail Demo Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "RmSvc", "DisplayName": "Radio Management Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "RpcEptMapper", "DisplayName": "RPC Endpoint Mapper", "Status": "Running", "StartType": "Automatic"}
+{"Name": "RpcLocator", "DisplayName": "Remote Procedure Call (RPC) Locator", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "RpcSs", "DisplayName": "Remote Procedure Call (RPC)", "Status": "Running", "StartType": "Automatic"}
+{"Name": "SamSs", "DisplayName": "Security Accounts Manager", "Status": "Running", "StartType": "Automatic"}
+{"Name": "SCardSvr", "DisplayName": "Smart Card", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "ScDeviceEnum", "DisplayName": "Smart Card Device Enumeration Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "Schedule", "DisplayName": "Task Scheduler", "Status": "Running", "StartType": "Automatic"}
+{"Name": "SCPolicySvc", "DisplayName": "Smart Card Removal Policy", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SDRSVC", "DisplayName": "Windows Backup", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "seclogon", "DisplayName": "Secondary Log-on", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SecurityHealthService", "DisplayName": "Windows Security Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "SEMgrSvc", "DisplayName": "Payments and NFC/SE Manager", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SENS", "DisplayName": "System Event Notification Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "Sense", "DisplayName": "Windows Defender Advanced Threat Protection Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "SensorDataService", "DisplayName": "Sensor Data Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SensorService", "DisplayName": "Sensor Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SensrSvc", "DisplayName": "Sensor Monitoring Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SessionEnv", "DisplayName": "Remote Desktop Configuration", "Status": "Running", "StartType": "Manual"}
+{"Name": "SharedAccess", "DisplayName": "Internet Connection Sharing (ICS)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "ShellHWDetection", "DisplayName": "Shell Hardware Detection", "Status": "Running", "StartType": "Automatic"}
+{"Name": "shpamsvc", "DisplayName": "Shared PC Account Manager", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "smphost", "DisplayName": "Microsoft Storage Spaces SMP", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SmsRouter", "DisplayName": "Microsoft Windows SMS Router Service.", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SNMPTrap", "DisplayName": "SNMP Trap", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "Spooler", "DisplayName": "Print Spooler", "Status": "Running", "StartType": "Automatic"}
+{"Name": "sppsvc", "DisplayName": "Software Protection", "Status": "Running", "StartType": "Automatic"}
+{"Name": "SSDPSRV", "DisplayName": "SSDP Discovery", "Status": "Running", "StartType": "Manual"}
+{"Name": "ssh-agent", "DisplayName": "OpenSSH Authentication Agent", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "SstpSvc", "DisplayName": "Secure Socket Tunneling Protocol Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "StateRepository", "DisplayName": "State Repository Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "StiSvc", "DisplayName": "Windows Image Acquisition (WIA)", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "StorSvc", "DisplayName": "Storage Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "svsvc", "DisplayName": "Spot Verifier", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "swprv", "DisplayName": "Microsoft Software Shadow Copy Provider", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "SysMain", "DisplayName": "SysMain", "Status": "Running", "StartType": "Automatic"}
+{"Name": "SystemEventsBroker", "DisplayName": "System Events Broker", "Status": "Running", "StartType": "Automatic"}
+{"Name": "TapiSrv", "DisplayName": "Telephony", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "TermService", "DisplayName": "Remote Desktop Services", "Status": "Running", "StartType": "Manual"}
+{"Name": "TextInputManagementService", "DisplayName": "Text Input Management Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "Themes", "DisplayName": "Themes", "Status": "Running", "StartType": "Automatic"}
+{"Name": "TieringEngineService", "DisplayName": "Storage Tiers Management", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "TimeBrokerSvc", "DisplayName": "Time Broker", "Status": "Running", "StartType": "Manual"}
+{"Name": "TokenBroker", "DisplayName": "Web Account Manager", "Status": "Running", "StartType": "Manual"}
+{"Name": "TrkWks", "DisplayName": "Distributed Link Tracking Client", "Status": "Running", "StartType": "Automatic"}
+{"Name": "TroubleshootingSvc", "DisplayName": "Recommended Troubleshooting Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "TrustedInstaller", "DisplayName": "Windows Modules Installer", "Status": "Running", "StartType": "Manual"}
+{"Name": "tzautoupdate", "DisplayName": "Auto Time Zone Updater", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "UdkUserSvc_16b77d", "DisplayName": "Udk User Service_16b77d", "Status": "Running", "StartType": "Manual"}
+{"Name": "UevAgentService", "DisplayName": "User Experience Virtualization Service", "Status": "Stopped", "StartType": "Disabled"}
+{"Name": "UmRdpService", "DisplayName": "Remote Desktop Services UserMode Port Redirector", "Status": "Running", "StartType": "Manual"}
+{"Name": "UnistoreSvc_16b77d", "DisplayName": "User Data Storage_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "upnphost", "DisplayName": "UPnP Device Host", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "UserDataSvc_16b77d", "DisplayName": "User Data Access_16b77d", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "UserManager", "DisplayName": "User Manager", "Status": "Running", "StartType": "Automatic"}
+{"Name": "UsoSvc", "DisplayName": "Update Orchestrator Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "VaultSvc", "DisplayName": "Credential Manager", "Status": "Running", "StartType": "Manual"}
+{"Name": "vds", "DisplayName": "Virtual Disk", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "VGAuthService", "DisplayName": "VMware Alias Manager and Ticket Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "vm3dservice", "DisplayName": "VMware SVGA Helper Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "vmicguestinterface", "DisplayName": "Hyper-V Guest Service Interface", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmicheartbeat", "DisplayName": "Hyper-V Heartbeat Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmickvpexchange", "DisplayName": "Hyper-V Data Exchange Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmicrdv", "DisplayName": "Hyper-V Remote Desktop Virtualization Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmicshutdown", "DisplayName": "Hyper-V Guest Shutdown Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmictimesync", "DisplayName": "Hyper-V Time Synchronization Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmicvmsession", "DisplayName": "Hyper-V PowerShell Direct Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "vmicvss", "DisplayName": "Hyper-V Volume Shadow Copy Requestor", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "VMTools", "DisplayName": "VMware Tools", "Status": "Running", "StartType": "Automatic"}
+{"Name": "vmvss", "DisplayName": "VMware Snapshot Provider", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "VSS", "DisplayName": "Volume Shadow Copy", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "W32Time", "DisplayName": "Windows Time", "Status": "Running", "StartType": "Manual"}
+{"Name": "WaaSMedicSvc", "DisplayName": "WaaSMedicSvc", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WalletService", "DisplayName": "WalletService", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WarpJITSvc", "DisplayName": "Warp JIT Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "wbengine", "DisplayName": "Block Level Backup Engine Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WbioSrvc", "DisplayName": "Windows Biometric Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "Wcmsvc", "DisplayName": "Windows Connection Manager", "Status": "Running", "StartType": "Automatic"}
+{"Name": "wcncsvc", "DisplayName": "Windows Connect Now - Config Registrar", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WdiServiceHost", "DisplayName": "Diagnostic Service Host", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WdiSystemHost", "DisplayName": "Diagnostic System Host", "Status": "Running", "StartType": "Manual"}
+{"Name": "WdNisSvc", "DisplayName": "Microsoft Defender Antivirus Network Inspection Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WebClient", "DisplayName": "WebClient", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "webthreatdefsvc", "DisplayName": "Web Threat Defense Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "webthreatdefusersvc_16b77d", "DisplayName": "Web Threat Defense User Service_16b77d", "Status": "Running", "StartType": "Automatic"}
+{"Name": "Wecsvc", "DisplayName": "Windows Event Collector", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WEPHOSTSVC", "DisplayName": "Windows Encryption Provider Host Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "wercplsupport", "DisplayName": "Problem Reports Control Panel Support", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WerSvc", "DisplayName": "Windows Error Reporting Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WFDSConMgrSvc", "DisplayName": "Wi-Fi Direct Services Connection Manager Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "whesvc", "DisplayName": "Windows Health and Optimized Experiences", "Status": "Running", "StartType": "Automatic"}
+{"Name": "WiaRpc", "DisplayName": "Still Image Acquisition Events", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WinDefend", "DisplayName": "Microsoft Defender Antivirus Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "WinHttpAutoProxySvc", "DisplayName": "WinHTTP Web Proxy Auto-Discovery Service", "Status": "Running", "StartType": "Manual"}
+{"Name": "Winmgmt", "DisplayName": "Windows Management Instrumentation", "Status": "Running", "StartType": "Automatic"}
+{"Name": "WinRM", "DisplayName": "Windows Remote Management (WS-Management)", "Status": "Running", "StartType": "Automatic"}
+{"Name": "wisvc", "DisplayName": "Windows Insider Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WlanSvc", "DisplayName": "WLAN AutoConfig", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "wlidsvc", "DisplayName": "Microsoft Account Sign-in Assistant", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "wlpasvc", "DisplayName": "Local Profile Assistant Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WManSvc", "DisplayName": "Windows Management Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "wmiApSrv", "DisplayName": "WMI Performance Adapter", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WMPNetworkSvc", "DisplayName": "Windows Media Player Network Sharing Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "workfolderssvc", "DisplayName": "Work Folders", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WpcMonSvc", "DisplayName": "Parental Controls", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WPDBusEnum", "DisplayName": "Portable Device Enumerator Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WpnService", "DisplayName": "Windows Push Notifications System Service", "Status": "Running", "StartType": "Automatic"}
+{"Name": "WpnUserService_16b77d", "DisplayName": "Windows Push Notifications User Service_16b77d", "Status": "Running", "StartType": "Automatic"}
+{"Name": "WSAIFabricSvc", "DisplayName": "WSAIFabricSvc", "Status": "Running", "StartType": "Automatic"}
+{"Name": "wscsvc", "DisplayName": "Security Center", "Status": "Running", "StartType": "Automatic"}
+{"Name": "WSearch", "DisplayName": "Windows Search", "Status": "Running", "StartType": "Automatic"}
+{"Name": "wuauserv", "DisplayName": "Windows Update", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "WwanSvc", "DisplayName": "WWAN AutoConfig", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "XblAuthManager", "DisplayName": "Xbox Live Auth Manager", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "XblGameSave", "DisplayName": "Xbox Live Game Save", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "XboxGipSvc", "DisplayName": "Xbox Accessory Management Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "XboxNetApiSvc", "DisplayName": "Xbox Live Networking Service", "Status": "Stopped", "StartType": "Manual"}
+{"Name": "ZTHELPER", "DisplayName": "ZTHELPER", "Status": "Stopped", "StartType": "Manual"}
